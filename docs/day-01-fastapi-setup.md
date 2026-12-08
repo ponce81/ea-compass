@@ -115,7 +115,7 @@ Check the installed versions:
 uv pip list | grep -Ei "fastapi|uvicorn|pydantic|starlette"
 ```
 
-You'll see **Starlette** (the web toolkit FastAPI is built on) and **Pydantic** (validation – your main topic on days 4–6) came along automatically.
+You'll see **Starlette** (the web toolkit FastAPI is built on) and **Pydantic** (validation – your main topic on days 6–8) came along automatically.
 
 ---
 
@@ -129,7 +129,7 @@ mkdir app
 touch app/__init__.py
 ```
 
-> **Why a folder `app/` instead of one `main.py`?** From Day 6 you'll add `routers/`, `models/`, `db.py` … A package from day one means imports like `from app.routers import capabilities` work without restructuring later.
+> **Why a folder `app/` instead of one `main.py`?** From Day 8 you'll add `routers/`, `models/`, `db.py` … A package from day one means imports like `from app.routers import capabilities` work without restructuring later.
 
 Create `app/main.py`:
 
@@ -156,7 +156,7 @@ Line by line:
 | `app = FastAPI(...)` | The application object. Uvicorn looks for it by name (`app.main:app` = module `app/main.py`, variable `app`). Title/version/description appear in the docs. |
 | `@app.get("/health")` | A **path operation decorator**: "when a GET request for `/health` arrives, call the function below". |
 | `tags=["ops"]` | Groups the endpoint in the Swagger UI. |
-| `-> dict[str, str]` | A return type hint. FastAPI uses hints to validate and document – this habit pays off on Day 4. |
+| `-> dict[str, str]` | A return type hint. FastAPI uses hints to validate and document – this habit pays off on Day 6. |
 | `return {...}` | FastAPI converts the dict to JSON and sets `Content-Type: application/json`. |
 | The docstring | Shows up as the endpoint description in `/docs`. |
 
@@ -170,7 +170,7 @@ uv run fastapi dev app/main.py
 
 `uv run` executes the command inside `.venv` – no need to "activate" anything. `fastapi dev` starts Uvicorn with **auto-reload** on port 8000.
 
-The equivalent "raw" Uvicorn command (good to know – containers use this form on Day 26):
+The equivalent "raw" Uvicorn command (good to know – containers use this form on Day 31):
 
 ```bash
 uv run uvicorn app.main:app --reload --port 8000
@@ -247,7 +247,7 @@ flowchart LR
     code["your code<br/>decorators + type hints + docstrings"] --> spec["/openapi.json<br/>generated at startup"]
     spec --> sw["/docs<br/>Swagger UI"]
     spec --> rd["/redoc<br/>ReDoc"]
-    spec -. "Day 25" .-> gen["generated JS client<br/>for the Vue frontend"]
+    spec -. "Day 30" .-> gen["generated JS client<br/>for the Vue frontend"]
 ```
 
 Exercise: in `openapi.json`, find your title, the `/health` path, the `ops` tag and the docstring. Everything you wrote is there – you never wrote the spec by hand.
@@ -382,9 +382,9 @@ ea-compass/
 ## Stretch goals (if you have time)
 
 1. **`async def` vs `def`** – change `def health()` to `async def health()`. Both work. Read FastAPI's
-   ["Concurrency and async / await"](https://fastapi.tiangolo.com/async/) page; you'll need `async` from Day 8 (async database calls).
+   ["Concurrency and async / await"](https://fastapi.tiangolo.com/async/) page; you'll need `async` from Day 11 (async database calls).
 2. **A version endpoint** – add `GET /version` returning `{"version": app.version}`. Where does it appear in `/docs`?
-3. **A path parameter preview** – add `GET /echo/{word}` with `def echo(word: str)`. Then try `def echo(word: int)` and call `/echo/abc`. You'll get a **422** – your first look at Pydantic validation, the topic of Day 4.
+3. **A path parameter preview** – add `GET /echo/{word}` with `def echo(word: str)`. Then try `def echo(word: int)` and call `/echo/abc`. You'll get a **422** – your first look at Pydantic validation, the topic of Day 6.
 
 ---
 
@@ -396,4 +396,4 @@ ea-compass/
 - FastAPI turns your code into an **OpenAPI** spec and interactive docs automatically.
 - `.venv` stays local; `pyproject.toml` + `uv.lock` go into Git.
 
-**Next:** Day 2 – ruff, pytest and your first automated test for `/health`.
+**Next:** Day 2 – Git & GitHub: push this branch, open your first pull request and protect `main`.
