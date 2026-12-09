@@ -222,14 +222,14 @@ sequenceDiagram
     R-->>C: 200 {json}
 ```
 
-- [ ] **Day 1 – Python project setup** → step-by-step: [day-01-fastapi-setup.md](day-01-fastapi-setup.md)
+- [x] **Day 1 – Python project setup** → step-by-step: [day-01-fastapi-setup.md](day-01-fastapi-setup.md)
   - Install `uv`, create `backend/services/repository`, Python 3.12+, add FastAPI and uvicorn.
   - A single `GET /health` endpoint; run it with `uvicorn --reload`.
   - Open `/docs` to see the automatically generated Swagger UI.
   - *Learn:* ASGI, path operations, auto-generated OpenAPI.
   - ✅ Done when `curl localhost:8000/health` returns `{"status":"ok"}`.
 
-- [ ] **Day 2 – 🔧 Git & GitHub: your first pull request**
+- [ ] **Day 2 – 🔧 Git & GitHub: your first pull request** → step-by-step: [day-02-git-github.md](day-02-git-github.md)
   - Mental model first: working tree → staging area (`git add`) → commit → branch → remote (`origin`).
     Practise `git status`, `git diff`, `git diff --staged`, `git log --oneline --graph`.
   - Install the GitHub CLI (`brew install gh`, `gh auth login`).
