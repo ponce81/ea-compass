@@ -1,6 +1,26 @@
 {
   "version": "0.2.0",
   "configurations": [
-    { "type": "chrome", "request": "launch", "name": "Launch EA Compass (Chrome)", "url": "http://localhost:5173", "webRoot": "${workspaceFolder}" }
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Launch EA Compass (Chrome)",
+      "url": "http://localhost:5173",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "name": "Repository service (FastAPI)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--port",
+        "8000"
+      ],
+      "cwd": "${workspaceFolder}/backend/services/repository",
+      "python": "${workspaceFolder}/backend/services/repository/.venv/bin/python",
+      "jinja": true
+    }
   ]
 }

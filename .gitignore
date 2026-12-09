@@ -8,3 +8,10 @@ infra/terraform/*.tfstate.*
 infra/terraform/tfplan
 .env
 .env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
