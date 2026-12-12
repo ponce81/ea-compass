@@ -222,14 +222,14 @@ sequenceDiagram
     R-->>C: 200 {json}
 ```
 
-- [x] **Day 1 – Python project setup** → step-by-step: [day-01-fastapi-setup.md](day-01-fastapi-setup.md)
+- [✅] **Day 1 – Python project setup** → step-by-step: [day-01-fastapi-setup.md](day-01-fastapi-setup.md)
   - Install `uv`, create `backend/services/repository`, Python 3.12+, add FastAPI and uvicorn.
   - A single `GET /health` endpoint; run it with `uvicorn --reload`.
   - Open `/docs` to see the automatically generated Swagger UI.
   - *Learn:* ASGI, path operations, auto-generated OpenAPI.
   - ✅ Done when `curl localhost:8000/health` returns `{"status":"ok"}`.
 
-- [ ] **Day 2 – 🔧 Git & GitHub: your first pull request** → step-by-step: [day-02-git-github.md](day-02-git-github.md)
+- [✅] **Day 2 – 🔧 Git & GitHub: your first pull request** → step-by-step: [day-02-git-github.md](day-02-git-github.md)
   - Mental model first: working tree → staging area (`git add`) → commit → branch → remote (`origin`).
     Practise `git status`, `git diff`, `git diff --staged`, `git log --oneline --graph`.
   - Install the GitHub CLI (`brew install gh`, `gh auth login`).
@@ -244,7 +244,7 @@ sequenceDiagram
   - *Learn:* why small PRs, squash vs merge commits, good commit messages, `git restore` / `git stash` to undo.
   - ✅ Done when Day 1 is merged into `main` through a PR, and a direct `git push origin main` is rejected.
 
-- [ ] **Day 3 – Tooling and tests**
+- [✅] **Day 3 – Tooling and tests** → step-by-step:  [day-03-tooling-test.md](day-02-tooling-test.md)
   - Add ruff (lint + format), pytest, httpx `AsyncClient`.
   - Write a test for `/health`; add a `Makefile` or `justfile` with `dev`, `test`, `lint`.
   - *Learn:* FastAPI test client, pytest fixtures.
