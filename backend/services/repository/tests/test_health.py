@@ -6,7 +6,7 @@ async def test_health_returns_ok(client: AsyncClient) -> None:
     response = await client.get("/health")
 
     assert response.status_code == 200
-    assert response.json() == {"status": "OK", "service": "repository"}
+    assert response.json() == {"status": "ok", "service": "repository"}
 
 
 async def test_health_rejects_post(client: AsyncClient) -> None:
