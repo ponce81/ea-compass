@@ -38,3 +38,6 @@ jobs:
 
       - name: Test
         run: make test
+      
+      - name: Add Test Summary
+        run: echo "### ✅ $(uv run pytest -q | tail -1)" >> "$GITHUB_STEP_SUMMARY"
