@@ -250,7 +250,7 @@ sequenceDiagram
   - *Learn:* FastAPI test client, pytest fixtures.
   - ✅ Done when `make test` passes.
 
-- [ ] **Day 4 – 🔧 Your first GitHub Actions workflow (backend CI)**
+- [✅] **Day 4 – 🔧 Your first GitHub Actions workflow (backend CI)** → step-by-step: [day-04-github-actions-ci.md](day-04-github-actions-ci.md)
   - Read the existing `.github/workflows/deploy.yml` top to bottom and annotate it: `on`, `jobs`, `runs-on`,
     `steps`, `uses` vs `run`, `needs`, `if`, `permissions`, `env`.
   - Create `.github/workflows/backend.yml` that runs the same commands as `make lint test`:

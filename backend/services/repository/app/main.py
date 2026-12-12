@@ -10,4 +10,4 @@ app = FastAPI(
 @app.get("/health", tags=["ops"])
 def health() -> dict[str, str]:
     """Liveness check for load balancers and monitoring."""
-    return {"status": "ok", "service":"repository"}
+    return {"status": "ok", "service": "repository"}
