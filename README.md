@@ -1,3 +1,5 @@
+[![Backend](https://github.com/ponce81/ea-compass/actions/workflows/backend.yml/badge.svg)](https://github.com/ponce81/ea-compass/actions/workflows/backend.yml)
+
 # EA Compass – Enterprise Architecture SaaS (prototype)
 
 Vue 3 + Vite prototype using **mock data** to show what an EA SaaS
