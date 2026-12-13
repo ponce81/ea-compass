@@ -298,7 +298,7 @@ flowchart LR
     st -- "≠ 0" --> bad["❌ check fails<br/>merge blocked"]
 ```
 
-- [ ] **Day 5 – Configuration with pydantic-settings**
+- [✅] **Day 5 – Configuration with pydantic-settings** → step-by-step: [day-05-config-secrets.md](day-05-config-secrets.md)
   - `Settings` class (`DATABASE_URL`, `ENV`, `CORS_ORIGINS`, `LOG_LEVEL`) read from `.env`; `.env` is already in `.gitignore`.
   - Expose settings through dependency injection (`Depends(get_settings)`).
   - 🔧 *DevOps:* commit a `.env.example` with every key and fake values. Add **pre-commit** hooks

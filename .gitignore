@@ -8,6 +8,7 @@ infra/terraform/*.tfstate.*
 infra/terraform/tfplan
 .env
 .env.*
+!.env.example
 
 # Python
 .venv/
