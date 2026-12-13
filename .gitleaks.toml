@@ -1,0 +1,9 @@
+# gitleaks: the built-in rules, plus one for this project's most likely leak.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "postgres-url-with-password"
+description = "PostgreSQL connection string with a real-looking password"
+regex = '''postgres(?:ql)?(?:\+\w+)?://[^:@\s/]+:([^@\s]{8,})@'''
+secretGroup = 1
