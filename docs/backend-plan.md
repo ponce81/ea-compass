@@ -353,7 +353,7 @@ classDiagram
 
 `schema.js` (frontend) → `CapabilityBase` (validation rules) → `CapabilityORM` (storage) is the mapping you repeat for every entity in Phase 3.
 
-- [ ] **Day 6 – First entity: Capability**
+- [✅] **Day 6 – First entity: Capability** → step-by-step: [day-06-capability-models.md](day-06-capability-models.md)
   - Translate the `Capabilities` entry in `src/data/schema.js` into Pydantic models:
     `CapabilityBase`, `CapabilityCreate`, `CapabilityUpdate` (all optional), `CapabilityRead`.
   - Enums (`importance`, `level`) as `Enum`/`Literal`; constraints like `Field(ge=1, le=5)` for maturity.
