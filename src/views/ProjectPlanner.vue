@@ -1,7 +1,7 @@
 <script setup>
 import { ref, reactive, computed } from 'vue'
 import { useRouter } from 'vue-router'
-import { Check, AlertTriangle, Info, XCircle, CheckCircle2 } from 'lucide-vue-next'
+import { Check, TriangleExclamationPoint, Info, CircleX, CircleCheck } from '@lucide/vue'
 import { db, tenantState, l1Caps, childrenOf, get, nameOf, dataForApp, techForApp, interfacesForApp, addPlannedProject, nextId, uniq, invYear, YEARS } from '../store'
 import { money, fmtMonth } from '../utils/format'
 import PageHead from '../components/PageHead.vue'
@@ -115,7 +115,7 @@ const analysis = computed(() => {
   const score = Math.max(0, 100 - findings.filter(f => f.level === 'bad').length * 20 - findings.filter(f => f.level === 'warn').length * 8)
   return { apps, data, ifaces, findings, overlaps, yearLoad, runDelta, score }
 })
-const levelIcon = { bad: XCircle, warn: AlertTriangle, info: Info }
+const levelIcon = { bad: CircleX, warn: TriangleExclamationPoint, info: Info }
 
 const canNext = computed(() => [
   form.name.trim() && form.start && form.end && form.end >= form.start && form.budget > 0,
@@ -251,7 +251,7 @@ function submit () {
             <component :is="levelIcon[f.level]" :size="16" style="flex-shrink:0;margin-top:1px" />
             <div><b v-if="f.principle">{{ db.principles.find(p => p.id === f.principle)?.name }}: </b>{{ f.text }}</div>
           </div>
-          <div v-if="!analysis.findings.length" class="alert ok"><CheckCircle2 :size="16" /> No issues found – fully compliant with architecture principles.</div>
+          <div v-if="!analysis.findings.length" class="alert ok"><CircleCheck :size="16" /> No issues found – fully compliant with architecture principles.</div>
         </div>
       </div>
       <div class="card">

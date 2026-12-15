@@ -1,6 +1,6 @@
 <script setup>
 import { computed } from 'vue'
-import { AppWindow, Wallet, FolderKanban, AlertTriangle, TrendingDown, Building2 } from 'lucide-vue-next'
+import { AppWindow, Wallet, FolderKanban, TriangleExclamationPoint, TrendingDown, BuildingComplex } from '@lucide/vue'
 import { db, YEARS, CURRENT_YEAR, currentApps, invYear, monthsUntil, appsForTech, runCostAt, l2Caps } from '../store'
 import { money, categoryColor, timeColor, fmtMonth } from '../utils/format'
 import PageHead from '../components/PageHead.vue'
@@ -40,8 +40,8 @@ const activeProjects = computed(() => db.projects.filter(p => ['Execution', 'Pla
     <Kpi label="Application run cost / yr" :value="money(runCost)" :icon="Wallet" color="var(--c-application)" :hint="`Target: ${money(targetRun)}`" :hint-tone="targetRun <= runCost ? 'good' : 'bad'" />
     <Kpi :label="`Change budget ${CURRENT_YEAR}`" :value="money(changeBudget)" :icon="TrendingDown" color="var(--c-implementation)" :hint="`${db.investments.length} investments`" />
     <Kpi label="Projects at risk" :value="atRisk.length" :icon="FolderKanban" color="#f59e0b" :hint="`of ${db.projects.length} projects`" hint-tone="bad" />
-    <Kpi label="Tech EOL ≤ 12 months" :value="eolTech.length" :icon="AlertTriangle" color="#dc2626" hint="incl. already expired" hint-tone="bad" />
-    <Kpi label="Capability gaps (≥2)" :value="gaps.length" :icon="Building2" color="var(--c-business)" :hint="`of ${l2Caps().length} capabilities`" />
+    <Kpi label="Tech EOL ≤ 12 months" :value="eolTech.length" :icon="TriangleExclamationPoint" color="#dc2626" hint="incl. already expired" hint-tone="bad" />
+    <Kpi label="Capability gaps (≥2)" :value="gaps.length" :icon="BuildingComplex" color="var(--c-business)" :hint="`of ${l2Caps().length} capabilities`" />
   </div>
 
   <div class="grid g-3 mt">

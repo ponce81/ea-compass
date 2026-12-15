@@ -1,7 +1,7 @@
 <script setup>
 import { ref, reactive, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { Plus, ShieldCheck, ArrowRight, BookOpen } from 'lucide-vue-next'
+import { Plus, ShieldCheck, ArrowRight, BookOpen } from '@lucide/vue'
 import { tenantState, tenantSnapshot, switchTenant, createTenant, CURRENT_YEAR } from '../store'
 import { libraryPrinciples, referenceCapabilities, baselineRadar } from '../data/library'
 import { money, initials, fmtMonth } from '../utils/format'

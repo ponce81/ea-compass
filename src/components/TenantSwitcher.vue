@@ -1,7 +1,7 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
-import { ChevronDown, Check, Plus, Building } from 'lucide-vue-next'
+import { ChevronDown, Check, Plus, Building } from '@lucide/vue'
 import { tenantState, activeTenant, switchTenant } from '../store'
 import { initials } from '../utils/format'
 

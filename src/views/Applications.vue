@@ -7,7 +7,7 @@ import Drawer from '../components/Drawer.vue'
 import Tag from '../components/Tag.vue'
 import EntityChip from '../components/EntityChip.vue'
 import EntityEditor from '../components/EntityEditor.vue'
-import { Plus, Pencil, Trash2 } from 'lucide-vue-next'
+import { Plus, Pencil, Trash } from '@lucide/vue'
 
 const tab = ref('inventory')
 const q = ref('')
@@ -183,7 +183,7 @@ const plateauNames = computed(() => db.plateaus.map(p => p.name))
       <div class="row" style="margin-bottom:16px">
         <button class="btn" @click="editor = { type: 'application', id: sel.id }"><Pencil :size="14" />Edit</button>
         <button class="btn" :title="`New interface from ${sel.name}`" @click="editor = { type: 'interface', id: null, preset: { from: sel.id } }"><Plus :size="14" />Interface</button>
-        <button class="btn danger" style="margin-left:auto" @click="editor = { type: 'application', id: sel.id, startMode: 'delete' }"><Trash2 :size="14" />Delete</button>
+        <button class="btn danger" style="margin-left:auto" @click="editor = { type: 'application', id: sel.id, startMode: 'delete' }"><Trash :size="14" />Delete</button>
       </div>
       <div class="drawer-section">
         <p class="muted">{{ sel.description }}</p>

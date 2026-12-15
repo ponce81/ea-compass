@@ -2,9 +2,9 @@
 import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import {
-  LayoutDashboard, Target, Building2, AppWindow, Database, Server, GitCompareArrows,
+  LayoutDashboard, Target, BuildingComplex, AppWindow, Database, Server, GitCompareArrows,
   Map as MapIcon, FolderKanban, Wallet, ShieldCheck, Network, Search, Compass, Shapes, FileSpreadsheet, Building, Layers
-} from 'lucide-vue-next'
+} from '@lucide/vue'
 import { searchAll, typeLabels, db, tenantState, activeTenant } from './store'
 import TenantSwitcher from './components/TenantSwitcher.vue'
 
@@ -36,7 +36,7 @@ const nav = [
     { to: '/strategy', label: 'Strategy & Motivation', icon: Target, color: 'var(--c-motivation)' }
   ] },
   { group: 'Architecture Domains', items: [
-    { to: '/business', label: 'Business', icon: Building2, color: 'var(--c-business)' },
+    { to: '/business', label: 'Business', icon: BuildingComplex, color: 'var(--c-business)' },
     { to: '/applications', label: 'Applications', icon: AppWindow, color: 'var(--c-application)' },
     { to: '/data', label: 'Data', icon: Database, color: 'var(--c-data)' },
     { to: '/technology', label: 'Technology', icon: Server, color: 'var(--c-technology)' }
