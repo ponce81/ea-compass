@@ -359,7 +359,7 @@ classDiagram
   - Enums (`importance`, `level`) as `Enum`/`Literal`; constraints like `Field(ge=1, le=5)` for maturity.
   - *Learn:* validation; why create, update and read models differ; `model_config`.
 
-- [ ] **Day 7 – camelCase and validators**
+- [✅] **Day 7 – camelCase and validators** → step-by-step: [day-07-camelcase-validators.md](day-07-camelcase-validators.md)
   - The frontend uses `parentId`, `targetMaturity`; Python uses snake_case. Configure
     `alias_generator=to_camel` so the JSON matches the frontend exactly.
   - Add a `@model_validator` rule, e.g. a level-1 capability must not have a parent.
