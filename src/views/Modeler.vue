@@ -9,7 +9,7 @@ import '@vue-flow/core/dist/theme-default.css'
 import '@vue-flow/controls/dist/style.css'
 import '@vue-flow/minimap/dist/style.css'
 import '@vue-flow/node-resizer/dist/style.css'
-import { Save, Download, Trash2, FilePlus2, Wand2, CheckCircle2, AlertTriangle, Workflow } from 'lucide-vue-next'
+import { Save, Download, Trash, FilePlusCorner, WandSparkles, CircleCheck, TriangleExclamationPoint, Workflow } from '@lucide/vue'
 import ArchiNode from '../archimate/ArchiNode.vue'
 import ArchiEdge from '../archimate/ArchiEdge.vue'
 import { ELEMENTS, RELATIONS, PALETTE, REPO_TYPE, allowedRelations, fillOf, strokeOf, toOpenExchangeXml } from '../archimate/notation'
@@ -266,9 +266,9 @@ const relSample = r => RELATIONS[r]
         <option v-for="d in db.diagrams" :key="d.id" :value="d.id">{{ d.name }}</option>
       </select>
       <input v-model="meta.name" type="text" class="name-input" placeholder="View name" @input="dirty = true" />
-      <button class="btn" title="New empty view" @click="newDiagram"><FilePlus2 :size="15" />New</button>
+      <button class="btn" title="New empty view" @click="newDiagram"><FilePlusCorner :size="15" />New</button>
       <div class="gen">
-        <Wand2 :size="15" class="gen-icon" />
+        <WandSparkles :size="15" class="gen-icon" />
         <select value="" @change="generate($event.target.value); $event.target.value = ''">
           <option value="">Generate from repository…</option>
           <optgroup label="Layered view of application">
@@ -287,7 +287,7 @@ const relSample = r => RELATIONS[r]
       <button class="btn primary" @click="save"><Save :size="15" />Save</button>
       <button class="btn" title="ArchiMate Open Exchange Format (.xml) – opens in Archi, BiZZdesign, Sparx…" @click="exportXml"><Download :size="15" />ArchiMate</button>
       <button class="btn" title="draw.io / diagrams.net file with ArchiMate 3 shapes" @click="exportDrawio"><Workflow :size="15" />draw.io</button>
-      <button class="icon-btn" title="Delete view" @click="removeDiagram"><Trash2 :size="16" /></button>
+      <button class="icon-btn" title="Delete view" @click="removeDiagram"><Trash :size="16" /></button>
     </div>
 
     <div class="workspace">
@@ -376,7 +376,7 @@ const relSample = r => RELATIONS[r]
               <span>Linked to repository element <b>{{ node.data.refId }}</b></span>
               <router-link v-if="explorerTypes.includes(node.data.refType)" :to="{ name: 'explorer', query: { type: node.data.refType, id: node.data.refId } }">Open in Impact Explorer →</router-link>
             </div>
-            <button class="btn" @click="deleteSelection"><Trash2 :size="14" />Remove from view</button>
+            <button class="btn" @click="deleteSelection"><Trash :size="14" />Remove from view</button>
           </div>
         </template>
         <template v-else-if="edge">
@@ -391,7 +391,7 @@ const relSample = r => RELATIONS[r]
               </select>
             </label>
             <label class="field">Label<input type="text" :value="edge.data.name" @input="setEdgeField('name', $event.target.value)" /></label>
-            <button class="btn" @click="deleteSelection"><Trash2 :size="14" />Delete relationship</button>
+            <button class="btn" @click="deleteSelection"><Trash :size="14" />Delete relationship</button>
           </div>
         </template>
         <template v-else>
@@ -406,8 +406,8 @@ const relSample = r => RELATIONS[r]
             <div v-for="(c, l) in typeCounts" :key="l" class="row between"><span class="row"><i class="dot" :style="{ background: fillOf(PALETTE.find(p => p.id === l).items[0].type), border: '1px solid ' + strokeOf(PALETTE.find(p => p.id === l).items[0].type) }" />{{ PALETTE.find(p => p.id === l).name }}</span><b>{{ c }}</b></div>
           </div>
           <h4 class="subtle mt" style="text-transform:uppercase;letter-spacing:.05em">Model check</h4>
-          <div v-if="!invalidEdges.length" class="alert ok small mt"><CheckCircle2 :size="15" />All relationships are valid ArchiMate.</div>
-          <div v-else class="alert warn small mt"><AlertTriangle :size="15" />{{ invalidEdges.length }} relationship(s) are not allowed for the connected element types.</div>
+          <div v-if="!invalidEdges.length" class="alert ok small mt"><CircleCheck :size="15" />All relationships are valid ArchiMate.</div>
+          <div v-else class="alert warn small mt"><TriangleExclamationPoint :size="15" />{{ invalidEdges.length }} relationship(s) are not allowed for the connected element types.</div>
           <div class="subtle mt">Tips: drag from a shape's edge handle to connect · Delete/Backspace removes the selection · resize a selected shape by its corners.</div>
         </template>
       </aside>

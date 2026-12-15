@@ -1,6 +1,6 @@
 <script setup>
 import { ref, reactive, computed } from 'vue'
-import { Pencil, Plus, Trash2, ArrowUp, ArrowDown, ArrowLeft, ArrowRight, AlertTriangle, Check } from 'lucide-vue-next'
+import { Pencil, Plus, Trash, ArrowUp, ArrowDown, ArrowLeft, ArrowRight, TriangleExclamationPoint, Check } from '@lucide/vue'
 import {
   db, l1Caps, childrenOf, appsForCap, capInvestment, projectsForCap, get,
   addCapability, updateCapability, moveCapability, deleteCapability, capabilityUsage, validateCapability
@@ -155,7 +155,7 @@ function confirmDelete () {
         <div><h2>{{ vs.name }}</h2><p>Primary stakeholder: {{ vs.stakeholder || '–' }} · {{ vs.stages.length }} stage(s)</p></div>
         <div class="row">
           <button class="btn" :aria-label="`Edit ${vs.name}`" @click="vsEditor = { id: vs.id }"><Pencil :size="14" />Edit</button>
-          <button class="btn danger" :aria-label="`Delete ${vs.name}`" @click="vsEditor = { id: vs.id, startMode: 'delete' }"><Trash2 :size="14" />Delete</button>
+          <button class="btn danger" :aria-label="`Delete ${vs.name}`" @click="vsEditor = { id: vs.id, startMode: 'delete' }"><Trash :size="14" />Delete</button>
         </div>
       </div>
       <div class="vs">
@@ -186,7 +186,7 @@ function confirmDelete () {
         <button class="btn" :disabled="pos <= 0" :title="sel.level === 1 ? 'Move left' : 'Move up'" @click="move(-1)"><component :is="sel.level === 1 ? ArrowLeft : ArrowUp" :size="14" /></button>
         <button class="btn" :disabled="pos >= siblings.length - 1" :title="sel.level === 1 ? 'Move right' : 'Move down'" @click="move(1)"><component :is="sel.level === 1 ? ArrowRight : ArrowDown" :size="14" /></button>
         <button v-if="sel.level === 1" class="btn" @click="startCreate(2, sel.id)"><Plus :size="14" />Add capability</button>
-        <button class="btn danger" style="margin-left:auto" @click="startDelete"><Trash2 :size="14" />Delete</button>
+        <button class="btn danger" style="margin-left:auto" @click="startDelete"><Trash :size="14" />Delete</button>
       </div>
       <div class="drawer-section">
         <p class="muted" v-if="sel.description">{{ sel.description }}</p>
@@ -228,7 +228,7 @@ function confirmDelete () {
         <label class="field">Description<textarea v-model="form.description" rows="3" maxlength="400" placeholder="What does the business do here, independent of how?" /></label>
       </template>
       <div v-if="mode === 'edit' && form.level === 2 && form.parentId !== sel?.parentId" class="alert info small">The capability moves to "{{ get('capability', form.parentId)?.name }}". Its ID ({{ sel.id }}) and all links stay the same.</div>
-      <div v-if="error || liveError" class="alert bad small"><AlertTriangle :size="15" />{{ error || liveError }}</div>
+      <div v-if="error || liveError" class="alert bad small"><TriangleExclamationPoint :size="15" />{{ error || liveError }}</div>
       <div class="row" style="justify-content:flex-end">
         <button type="button" class="btn" @click="mode === 'create' ? close() : (mode = 'view')">Cancel</button>
         <button type="submit" class="btn primary" :disabled="!form.name.trim() || !!liveError">{{ mode === 'create' ? 'Add' : 'Save changes' }}</button>
@@ -238,7 +238,7 @@ function confirmDelete () {
     <!-- delete -->
     <template v-else-if="mode === 'delete' && sel && usage">
       <template v-if="usage.children.length">
-        <div class="alert warn"><AlertTriangle :size="16" style="flex-shrink:0" />"{{ sel.name }}" still contains {{ usage.children.length }} capabilities. Move them to another domain or delete them first.</div>
+        <div class="alert warn"><TriangleExclamationPoint :size="16" style="flex-shrink:0" />"{{ sel.name }}" still contains {{ usage.children.length }} capabilities. Move them to another domain or delete them first.</div>
         <div class="row mt"><button class="btn" @click="mode = 'view'">Back</button></div>
       </template>
       <template v-else>
@@ -263,10 +263,10 @@ function confirmDelete () {
           </label>
           <p class="subtle" style="margin-top:6px">Moving links is useful when merging two capabilities. Diagram shapes stay on their views; their repository link is moved or removed.</p>
         </template>
-        <div v-if="error" class="alert bad small mt"><AlertTriangle :size="15" />{{ error }}</div>
+        <div v-if="error" class="alert bad small mt"><TriangleExclamationPoint :size="15" />{{ error }}</div>
         <div class="row mt" style="justify-content:flex-end">
           <button class="btn" @click="mode = 'view'">Cancel</button>
-          <button class="btn danger-solid" @click="confirmDelete"><Trash2 :size="14" />Delete{{ replaceWith ? ' & move links' : '' }}</button>
+          <button class="btn danger-solid" @click="confirmDelete"><Trash :size="14" />Delete{{ replaceWith ? ' & move links' : '' }}</button>
         </div>
       </template>
     </template>

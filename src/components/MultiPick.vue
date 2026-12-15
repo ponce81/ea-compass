@@ -1,7 +1,7 @@
 <script setup>
 // Multi-select with chips and a searchable option list.
 import { ref, computed } from 'vue'
-import { X } from 'lucide-vue-next'
+import { X } from '@lucide/vue'
 const props = defineProps({ modelValue: { type: Array, default: () => [] }, options: Array, placeholder: { type: String, default: 'Add…' } })
 const emit = defineEmits(['update:modelValue'])
 const q = ref('')

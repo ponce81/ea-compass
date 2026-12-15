@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from 'vue'
-import { Download, FileCode2, Image, Printer, Shapes, Package, Maximize2, Minimize2, CheckCircle2, Workflow } from 'lucide-vue-next'
+import { Download, FileCodeCorner, Image, Printer, Shapes, Package, Maximize2, Minimize2, CircleCheck, Workflow } from '@lucide/vue'
 import { db, l1Caps, saveDiagram } from '../store'
 import { buildStatesModel, transitions, plateauSummary, changesCsv, modelToDiagrams } from '../archimate/states'
 import { viewToSvg, svgToPng } from '../archimate/svgRender'
@@ -117,7 +117,7 @@ function saveToModeler () {
     <div class="card mt exportbar">
       <span class="subtle strong">Export</span>
       <button class="btn primary" :disabled="!!busy" @click="exportZip"><Package :size="15" />{{ busy === 'zip' ? 'Packing…' : 'Download all (ZIP)' }}</button>
-      <button class="btn" title="One ArchiMate model with all views – opens in Archi, BiZZdesign, Sparx" @click="exportXml"><FileCode2 :size="15" />ArchiMate model (.xml)</button>
+      <button class="btn" title="One ArchiMate model with all views – opens in Archi, BiZZdesign, Sparx" @click="exportXml"><FileCodeCorner :size="15" />ArchiMate model (.xml)</button>
       <button class="btn" title="draw.io / diagrams.net – one page per view, editable ArchiMate 3 shapes" @click="exportDrawio"><Workflow :size="15" />draw.io</button>
       <span class="sep" />
       <span class="subtle">This view:</span>
@@ -126,7 +126,7 @@ function saveToModeler () {
       <span class="sep" />
       <button class="btn" @click="printAll"><Printer :size="15" />Print / PDF</button>
       <button class="btn" @click="saveToModeler"><Shapes :size="15" />Save views to Modeler</button>
-      <span v-if="message" class="tag t-green"><CheckCircle2 :size="13" />{{ message }}</span>
+      <span v-if="message" class="tag t-green"><CircleCheck :size="13" />{{ message }}</span>
     </div>
 
     <div class="tabs mt">

@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from 'vue'
-import { FileSpreadsheet, Upload, Download, CheckCircle2, AlertTriangle, XCircle } from 'lucide-vue-next'
+import { FileSpreadsheet, Upload, Download, CircleCheck, TriangleExclamationPoint, CircleX } from '@lucide/vue'
 import { buildTemplate, parseWorkbook, download, SHEETS } from '../utils/excel'
 import { applyImport } from '../store'
 import PageHead from '../components/PageHead.vue'
@@ -77,8 +77,8 @@ const actionTone = { new: 'green', update: 'blue', unchanged: 'grey', error: 're
         <div><b>{{ busy === 'parse' ? 'Reading workbook…' : 'Drop an Excel file here or click to choose' }}</b></div>
         <div v-if="fileName" class="subtle">Last file: {{ fileName }}</div>
       </label>
-      <div v-if="error" class="alert bad mt"><XCircle :size="16" />{{ error }}</div>
-      <div v-if="done" class="alert ok mt"><CheckCircle2 :size="16" />Imported {{ done.n }} element(s): {{ done.new }} new, {{ done.update }} updated. Changes are kept in memory until you reload the page.</div>
+      <div v-if="error" class="alert bad mt"><CircleX :size="16" />{{ error }}</div>
+      <div v-if="done" class="alert ok mt"><CircleCheck :size="16" />Imported {{ done.n }} element(s): {{ done.new }} new, {{ done.update }} updated. Changes are kept in memory until you reload the page.</div>
     </div>
   </div>
 
@@ -95,7 +95,7 @@ const actionTone = { new: 'green', update: 'blue', unchanged: 'grey', error: 're
         </div>
       </div>
       <div v-if="preview.unknownSheets.length" class="alert info small" style="margin-bottom:10px">Ignored sheets: {{ preview.unknownSheets.join(', ') }}</div>
-      <div v-if="!hasErrors && !toImport" class="alert ok small" style="margin-bottom:10px"><CheckCircle2 :size="15" />The workbook matches the repository – nothing to import.</div>
+      <div v-if="!hasErrors && !toImport" class="alert ok small" style="margin-bottom:10px"><CircleCheck :size="15" />The workbook matches the repository – nothing to import.</div>
 
       <div class="row between" style="margin-bottom:12px">
         <div class="seg">
@@ -110,7 +110,7 @@ const actionTone = { new: 'green', update: 'blue', unchanged: 'grey', error: 're
         </div>
       </div>
 
-      <div v-for="e in sheet?.sheetErrors || []" :key="e" class="alert bad small" style="margin-bottom:8px"><AlertTriangle :size="15" />{{ e }}</div>
+      <div v-for="e in sheet?.sheetErrors || []" :key="e" class="alert bad small" style="margin-bottom:8px"><TriangleExclamationPoint :size="15" />{{ e }}</div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Row</th><th>ID</th><th>Name</th><th>Action</th><th>Details</th></tr></thead>

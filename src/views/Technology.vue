@@ -1,7 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { db, appsForTech, monthsUntil, nameOf } from '../store'
-import { Plus } from 'lucide-vue-next'
+import { Plus } from '@lucide/vue'
 import Drawer from '../components/Drawer.vue'
 import EntityEditor from '../components/EntityEditor.vue'
 import { radarColor, fmtMonth } from '../utils/format'

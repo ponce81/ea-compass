@@ -1,7 +1,7 @@
 <script setup>
 // Create / edit / delete a value stream: name, stakeholder and ordered stages with their capabilities.
 import { ref, reactive, computed } from 'vue'
-import { Plus, Trash2, ArrowUp, ArrowDown, X, AlertTriangle } from 'lucide-vue-next'
+import { Plus, Trash, ArrowUp, ArrowDown, X, TriangleExclamationPoint } from '@lucide/vue'
 import { db, validateValueStream, saveValueStream, deleteValueStream } from '../store'
 import MultiPick from './MultiPick.vue'
 
@@ -85,10 +85,10 @@ function confirmDelete () {
       <small v-if="shown.stages" class="err" style="display:block;margin-top:6px">{{ shown.stages }}</small>
     </div>
 
-    <div v-if="tried && Object.keys(errors).length" class="alert bad small mt"><AlertTriangle :size="15" />Please fix the highlighted fields.</div>
-    <div v-if="saveError" class="alert bad small mt"><AlertTriangle :size="15" />{{ saveError }}</div>
+    <div v-if="tried && Object.keys(errors).length" class="alert bad small mt"><TriangleExclamationPoint :size="15" />Please fix the highlighted fields.</div>
+    <div v-if="saveError" class="alert bad small mt"><TriangleExclamationPoint :size="15" />{{ saveError }}</div>
     <div class="row mt" style="justify-content:flex-end">
-      <button v-if="id" type="button" class="btn danger" style="margin-right:auto" @click="mode = 'delete'"><Trash2 :size="14" />Delete</button>
+      <button v-if="id" type="button" class="btn danger" style="margin-right:auto" @click="mode = 'delete'"><Trash :size="14" />Delete</button>
       <button type="button" class="btn" @click="$emit('cancel')">Cancel</button>
       <button type="submit" class="btn primary">{{ id ? 'Save changes' : 'Create' }}</button>
     </div>
@@ -97,10 +97,10 @@ function confirmDelete () {
   <div v-else>
     <p style="margin-bottom:12px">Delete the value stream <b>{{ existing.name }}</b> with its {{ existing.stages.length }} stage(s)?</p>
     <div class="alert ok small">The capabilities themselves are not affected – only this value stream and its stage mapping are removed.</div>
-    <div v-if="saveError" class="alert bad small mt"><AlertTriangle :size="15" />{{ saveError }}</div>
+    <div v-if="saveError" class="alert bad small mt"><TriangleExclamationPoint :size="15" />{{ saveError }}</div>
     <div class="row mt" style="justify-content:flex-end">
       <button class="btn" @click="id && startMode === 'delete' ? $emit('cancel') : (mode = 'form')">{{ startMode === 'delete' ? 'Cancel' : 'Back' }}</button>
-      <button class="btn danger-solid" @click="confirmDelete"><Trash2 :size="14" />Delete value stream</button>
+      <button class="btn danger-solid" @click="confirmDelete"><Trash :size="14" />Delete value stream</button>
     </div>
   </div>
 </template>

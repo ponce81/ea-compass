@@ -1,6 +1,6 @@
 <script setup>
 import { watch, onBeforeUnmount } from 'vue'
-import { X } from 'lucide-vue-next'
+import { X } from '@lucide/vue'
 const props = defineProps({ open: Boolean, title: String, subtitle: String })
 const emit = defineEmits(['close'])
 // Esc closes the drawer

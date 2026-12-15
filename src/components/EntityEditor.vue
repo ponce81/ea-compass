@@ -2,7 +2,7 @@
 // Create / edit / delete form for applications, interfaces, data objects and technologies.
 // Fields come from the shared schema (same rules as the Excel import).
 import { ref, reactive, computed, watch } from 'vue'
-import { Trash2, AlertTriangle, Plus, X } from 'lucide-vue-next'
+import { Trash, TriangleExclamationPoint, Plus, X } from '@lucide/vue'
 import { db, specFor, validateEntity, saveEntity, deleteEntity, entityUsage, defaultRoadmap, ROADMAP_STATES, nameOf } from '../store'
 import { fmtMonth } from '../utils/format'
 import MultiPick from './MultiPick.vue'
@@ -160,10 +160,10 @@ function confirmDelete () {
       <small v-if="shown.crud" class="err">{{ shown.crud }}</small>
     </div>
 
-    <div v-if="tried && Object.keys(errors).length" class="alert bad small mt"><AlertTriangle :size="15" />Please fix the highlighted fields.</div>
-    <div v-if="saveError" class="alert bad small mt"><AlertTriangle :size="15" />{{ saveError }}</div>
+    <div v-if="tried && Object.keys(errors).length" class="alert bad small mt"><TriangleExclamationPoint :size="15" />Please fix the highlighted fields.</div>
+    <div v-if="saveError" class="alert bad small mt"><TriangleExclamationPoint :size="15" />{{ saveError }}</div>
     <div class="row mt" style="justify-content:flex-end">
-      <button v-if="id" type="button" class="btn danger" style="margin-right:auto" @click="mode = 'delete'"><Trash2 :size="14" />Delete</button>
+      <button v-if="id" type="button" class="btn danger" style="margin-right:auto" @click="mode = 'delete'"><Trash :size="14" />Delete</button>
       <button type="button" class="btn" @click="$emit('cancel')">Cancel</button>
       <button type="submit" class="btn primary">{{ id ? 'Save changes' : 'Create' }}</button>
     </div>
@@ -188,10 +188,10 @@ function confirmDelete () {
         <p v-if="LABEL.hint && (type !== 'application' || !replaceWith)" class="subtle" style="margin-top:6px">{{ LABEL.hint }}</p>
       </template>
     </template>
-    <div v-if="saveError" class="alert bad small mt"><AlertTriangle :size="15" />{{ saveError }}</div>
+    <div v-if="saveError" class="alert bad small mt"><TriangleExclamationPoint :size="15" />{{ saveError }}</div>
     <div class="row mt" style="justify-content:flex-end">
       <button class="btn" @click="mode = 'form'">Back</button>
-      <button class="btn danger-solid" @click="confirmDelete"><Trash2 :size="14" />Delete{{ replaceWith ? (type === 'technology' ? ' & replace' : ' & move links') : '' }}</button>
+      <button class="btn danger-solid" @click="confirmDelete"><Trash :size="14" />Delete{{ replaceWith ? (type === 'technology' ? ' & replace' : ' & move links') : '' }}</button>
     </div>
   </div>
 </template>
