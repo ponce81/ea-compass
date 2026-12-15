@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",
-    "vite": "^6.0.7",
+    "vite": "^8.4.2",
     "vite-node": "^3.0.5"
   },
   "overrides": {
