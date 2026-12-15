@@ -1,0 +1,1014 @@
+{
+  "acme": [
+    {
+      "id": "C1",
+      "name": "Customer Management",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Customer Officer"
+    },
+    {
+      "id": "C1.1",
+      "name": "Customer Onboarding",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Customer Service",
+      "description": "Registering and verifying new customers across channels."
+    },
+    {
+      "id": "C1.2",
+      "name": "CRM & Relationship Mgmt",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Sales Ops",
+      "description": "Managing accounts, contacts, opportunities and interactions."
+    },
+    {
+      "id": "C1.3",
+      "name": "Customer Service",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Customer Service",
+      "description": "Handling requests, complaints and service cases."
+    },
+    {
+      "id": "C1.4",
+      "name": "Customer Analytics",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Data & Analytics",
+      "description": "Segmentation, churn prediction and customer insights."
+    },
+    {
+      "id": "C2",
+      "name": "Sales & Marketing",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Commercial Officer"
+    },
+    {
+      "id": "C2.1",
+      "name": "Campaign Management",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Marketing",
+      "description": "Planning and executing marketing campaigns."
+    },
+    {
+      "id": "C2.2",
+      "name": "Pricing",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Pricing",
+      "description": "Price list management, discounts and price optimization."
+    },
+    {
+      "id": "C2.3",
+      "name": "Order Capture",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Sales Ops",
+      "description": "Capturing quotes and orders from all channels."
+    },
+    {
+      "id": "C2.4",
+      "name": "E-Commerce",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 2,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "Head of Digital",
+      "description": "Online storefront, checkout and digital sales."
+    },
+    {
+      "id": "C3",
+      "name": "Product & Service Delivery",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "id": "C3.1",
+      "name": "Product Management",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Product",
+      "description": "Product lifecycle and product information."
+    },
+    {
+      "id": "C3.2",
+      "name": "Supply Chain Planning",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Supply Chain",
+      "description": "Demand and supply planning."
+    },
+    {
+      "id": "C3.3",
+      "name": "Warehouse & Logistics",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Logistics",
+      "description": "Inventory, picking, shipping."
+    },
+    {
+      "id": "C3.4",
+      "name": "Field Service",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Field Service",
+      "description": "Planning and executing on-site service."
+    },
+    {
+      "id": "C4",
+      "name": "Finance",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "id": "C4.1",
+      "name": "General Ledger",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 4,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Accounting",
+      "description": "Financial accounting and closing."
+    },
+    {
+      "id": "C4.2",
+      "name": "Billing & Invoicing",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Billing",
+      "description": "Invoicing, credit notes and revenue recognition."
+    },
+    {
+      "id": "C4.3",
+      "name": "Procurement",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Procurement",
+      "description": "Source-to-pay processes."
+    },
+    {
+      "id": "C4.4",
+      "name": "Controlling & Reporting",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Controlling",
+      "description": "Management reporting and planning."
+    },
+    {
+      "id": "C5",
+      "name": "People",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief People Officer"
+    },
+    {
+      "id": "C5.1",
+      "name": "Recruiting",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Low",
+      "owner": "Head of Talent",
+      "description": "Attracting and hiring talent."
+    },
+    {
+      "id": "C5.2",
+      "name": "Payroll",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 4,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of HR Ops",
+      "description": "Salary calculation and payment."
+    },
+    {
+      "id": "C5.3",
+      "name": "Learning & Development",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Low",
+      "owner": "Head of Talent",
+      "description": "Training and skills development."
+    },
+    {
+      "id": "C6",
+      "name": "IT & Data Management",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Information Officer"
+    },
+    {
+      "id": "C6.1",
+      "name": "Identity & Access Mgmt",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 3,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "CISO",
+      "description": "Identities, authentication and authorization."
+    },
+    {
+      "id": "C6.2",
+      "name": "Data Platform & Analytics",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Data & Analytics",
+      "description": "Data integration, storage and analytics platform."
+    },
+    {
+      "id": "C6.3",
+      "name": "Integration",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Integration",
+      "description": "APIs, events and data integration."
+    },
+    {
+      "id": "C6.4",
+      "name": "Security Operations",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "CISO",
+      "description": "Monitoring, detection and incident response."
+    }
+  ],
+  "meridian": [
+    {
+      "id": "C1",
+      "name": "Patient Access",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "id": "C1.1",
+      "name": "Appointment Scheduling",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Patient Services",
+      "description": "Booking of outpatient and elective appointments."
+    },
+    {
+      "id": "C1.2",
+      "name": "Patient Registration & Admission",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Patient Services",
+      "description": ""
+    },
+    {
+      "id": "C1.3",
+      "name": "Patient Portal & Communication",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Digital Health",
+      "description": ""
+    },
+    {
+      "id": "C2",
+      "name": "Clinical Care",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Medical Officer"
+    },
+    {
+      "id": "C2.1",
+      "name": "Clinical Documentation (EHR)",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 2,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "Chief Medical Information Officer",
+      "description": ""
+    },
+    {
+      "id": "C2.2",
+      "name": "Medication Management",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Pharmacy",
+      "description": ""
+    },
+    {
+      "id": "C2.3",
+      "name": "Diagnostic Imaging",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 4,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Radiology",
+      "description": ""
+    },
+    {
+      "id": "C2.4",
+      "name": "Laboratory Diagnostics",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Laboratory",
+      "description": ""
+    },
+    {
+      "id": "C3",
+      "name": "Care Operations",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "id": "C3.1",
+      "name": "Bed & Capacity Management",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Patient Flow",
+      "description": ""
+    },
+    {
+      "id": "C3.2",
+      "name": "Staff Rostering",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Director of Nursing",
+      "description": ""
+    },
+    {
+      "id": "C3.3",
+      "name": "Pharmacy & Supply Logistics",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Pharmacy",
+      "description": ""
+    },
+    {
+      "id": "C4",
+      "name": "Finance & Revenue Cycle",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "id": "C4.1",
+      "name": "Patient Billing & Claims",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Revenue Cycle",
+      "description": ""
+    },
+    {
+      "id": "C4.2",
+      "name": "Financial Accounting",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Accounting",
+      "description": ""
+    },
+    {
+      "id": "C4.3",
+      "name": "Procurement",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 3,
+      "importance": "Low",
+      "owner": "Head of Procurement",
+      "description": ""
+    },
+    {
+      "id": "C5",
+      "name": "Research & Quality",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Medical Officer"
+    },
+    {
+      "id": "C5.1",
+      "name": "Clinical Research",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 1,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Research",
+      "description": ""
+    },
+    {
+      "id": "C5.2",
+      "name": "Quality & Regulatory Reporting",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Quality",
+      "description": ""
+    },
+    {
+      "id": "C6",
+      "name": "IT & Data",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Information Officer"
+    },
+    {
+      "id": "C6.1",
+      "name": "Identity & Access Mgmt",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "CISO",
+      "description": ""
+    },
+    {
+      "id": "C6.2",
+      "name": "Health Data Platform",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Data",
+      "description": ""
+    },
+    {
+      "id": "C6.3",
+      "name": "Clinical Integration (HL7/FHIR)",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "Head of Integration",
+      "description": ""
+    },
+    {
+      "id": "C6.4",
+      "name": "Cybersecurity Operations",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "CISO",
+      "description": ""
+    }
+  ],
+  "solvara": [
+    {
+      "id": "C1",
+      "name": "Distribution",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Commercial Officer"
+    },
+    {
+      "id": "C1.1",
+      "name": "Broker Management",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Broker Channel",
+      "description": ""
+    },
+    {
+      "id": "C1.2",
+      "name": "Direct Sales (online)",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Digital",
+      "description": ""
+    },
+    {
+      "id": "C1.3",
+      "name": "Embedded / Partner Insurance",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Partnerships",
+      "description": ""
+    },
+    {
+      "id": "C2",
+      "name": "Underwriting & Product",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Underwriting Officer"
+    },
+    {
+      "id": "C2.1",
+      "name": "Product Configuration",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 1,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Product",
+      "description": ""
+    },
+    {
+      "id": "C2.2",
+      "name": "Pricing & Rating",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "Head of Pricing",
+      "description": ""
+    },
+    {
+      "id": "C2.3",
+      "name": "Risk Assessment",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Underwriting",
+      "description": ""
+    },
+    {
+      "id": "C3",
+      "name": "Policy Administration",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Operating Officer"
+    },
+    {
+      "id": "C3.1",
+      "name": "Policy Issuance",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Operations",
+      "description": ""
+    },
+    {
+      "id": "C3.2",
+      "name": "Endorsements & Renewals",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Operations",
+      "description": ""
+    },
+    {
+      "id": "C3.3",
+      "name": "Billing & Collections",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "Medium",
+      "owner": "Head of Finance Operations",
+      "description": ""
+    },
+    {
+      "id": "C4",
+      "name": "Claims",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Claims Officer"
+    },
+    {
+      "id": "C4.1",
+      "name": "First Notice of Loss",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 5,
+      "importance": "High",
+      "owner": "Head of Claims",
+      "description": ""
+    },
+    {
+      "id": "C4.2",
+      "name": "Claims Handling & Settlement",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Claims",
+      "description": ""
+    },
+    {
+      "id": "C4.3",
+      "name": "Fraud Detection",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Special Investigations",
+      "description": ""
+    },
+    {
+      "id": "C5",
+      "name": "Finance & Risk",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Financial Officer"
+    },
+    {
+      "id": "C5.1",
+      "name": "Financial Accounting (IFRS 17)",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Accounting",
+      "description": ""
+    },
+    {
+      "id": "C5.2",
+      "name": "Actuarial & Solvency II",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Chief Actuary",
+      "description": ""
+    },
+    {
+      "id": "C5.3",
+      "name": "Reinsurance Management",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 1,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "Head of Reinsurance",
+      "description": ""
+    },
+    {
+      "id": "C6",
+      "name": "IT & Data",
+      "level": 1,
+      "parentId": null,
+      "owner": "Chief Information Officer"
+    },
+    {
+      "id": "C6.1",
+      "name": "Identity & Access Mgmt",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 3,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "CISO",
+      "description": ""
+    },
+    {
+      "id": "C6.2",
+      "name": "Data & Analytics Platform",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Chief Data Officer",
+      "description": ""
+    },
+    {
+      "id": "C6.3",
+      "name": "Integration & Events",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 4,
+      "importance": "High",
+      "owner": "Head of Integration",
+      "description": ""
+    }
+  ],
+  "library": [
+    {
+      "id": "C1",
+      "name": "Customer Management",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C1.1",
+      "name": "Customer Onboarding",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C1.2",
+      "name": "Relationship Management",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C1.3",
+      "name": "Customer Service",
+      "level": 2,
+      "parentId": "C1",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C2",
+      "name": "Products & Services",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C2.1",
+      "name": "Product Management",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C2.2",
+      "name": "Service Delivery",
+      "level": 2,
+      "parentId": "C2",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C3",
+      "name": "Sales & Marketing",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C3.1",
+      "name": "Marketing",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C3.2",
+      "name": "Sales",
+      "level": 2,
+      "parentId": "C3",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C4",
+      "name": "Finance",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C4.1",
+      "name": "Accounting",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C4.2",
+      "name": "Procurement",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C4.3",
+      "name": "Controlling",
+      "level": 2,
+      "parentId": "C4",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C5",
+      "name": "People",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C5.1",
+      "name": "Talent Management",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C5.2",
+      "name": "Payroll",
+      "level": 2,
+      "parentId": "C5",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C6",
+      "name": "IT & Data Management",
+      "level": 1,
+      "parentId": null,
+      "owner": "tbd"
+    },
+    {
+      "id": "C6.1",
+      "name": "Identity & Access Mgmt",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C6.2",
+      "name": "Data & Analytics",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C6.3",
+      "name": "Integration",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    },
+    {
+      "id": "C6.4",
+      "name": "Security Operations",
+      "level": 2,
+      "parentId": "C6",
+      "maturity": 2,
+      "targetMaturity": 3,
+      "importance": "Medium",
+      "owner": "tbd",
+      "description": ""
+    }
+  ]
+}

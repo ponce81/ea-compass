@@ -1,0 +1,37 @@
+# Dependabot opens pull requests when a dependency has a new version.
+# CI tests every one of them; you review and merge.
+version: 2
+updates:
+- package-ecosystem: "uv"
+  directory: "/backend/services/repository"
+  schedule:
+    interval: "weekly"
+  groups:
+    backend-minor-and-patch:
+      patterns: [ "*" ]
+      update-types: [ "minor", "patch" ]
+
+- package-ecosystem: "npm"
+  directory: "/"
+  schedule:
+    interval: "weekly"
+  groups:
+    frontend-minor-and-patch:
+      patterns: [ "*" ]
+      update-types: [ "minor", "patch" ]
+
+- package-ecosystem: "github-actions"
+  directory: "/"
+  schedule:
+    interval: "weekly"
+  groups:
+    github-actions:
+      patterns: [ "*" ]
+
+- package-ecosystem: "pre-commit"
+  directory: "/"
+  schedule:
+    interval: "monthly"
+  groups:
+    pre-commit-hooks:
+      patterns: [ "*" ]
