@@ -1,5 +1,5 @@
 <script setup>
-defineProps({ label: String, value: [String, Number], hint: String, hintTone: String, icon: Object, color: String })
+defineProps({ label: String, value: [String, Number], hint: String, hintTone: String, icon: [Object, Function], color: String })
 </script>
 <template>
   <div class="card kpi">
